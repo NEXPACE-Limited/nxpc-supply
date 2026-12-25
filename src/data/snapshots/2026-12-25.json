@@ -1,0 +1,43 @@
+{
+  "takenAt": 1798195090564,
+  "head": {
+    "chainId": 68414,
+    "blockNumber": 23768471,
+    "timestamp": 1798195087000
+  },
+  "balances": {
+    "burn": 119351358.35436569,
+    "burn-zero": 6.195476999999979,
+    "contribution-reward-distributor": 639487918,
+    "contribution-reward-dist-wallet": 0,
+    "team-vesting": 2829317.8,
+    "advisor-vesting": 2000000,
+    "cold-recycle-vault": 0,
+    "recycle-vault": 0,
+    "l1-bridge-lock": 134402716.29927623,
+    "revenue-wallet": 29900161.10790061,
+    "nuc-ipmg-wallet": 9873986.2,
+    "creator-wallet": 1106244.6147514496,
+    "treasury": 2784540.7924730694,
+    "warp-fee-wallet": 44208.551677014424,
+    "hot-platform-fee-wallet": 20543.4,
+    "platform-fee-wallet": 3.27e-7,
+    "nextmeso-company": 40204510.33241063,
+    "nextmeso-user": 5091242.633351685,
+    "wnxpc": 483155.60101113823,
+    "ecosystem-builder": 9000000,
+    "nxpc-distributor": 1418.6654110276518,
+    "nxpc-claim": 332.14292,
+    "vrf-coordinator": 50.29340120000293,
+    "gas-sponsor-wallet": 245763.83626598347,
+    "ops-wallets": 1146333,
+    "contribution-reward-wallet": 0,
+    "contribution-reward-dist-wallet-old": 0,
+    "ipmg-legacy": 0,
+    "exchange-offering": 0,
+    "community-airdrop": 0,
+    "liquidity-provision": 0
+  },
+  "failures": [],
+  "fromChain": true
+}
